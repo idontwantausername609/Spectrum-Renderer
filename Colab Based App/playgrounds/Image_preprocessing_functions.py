@@ -53,7 +53,7 @@ def bright_col(img):
 def plot_graph(grey, spectra):
     fig, ax = plt.subplots(1, figsize=(12, 20))
 
-    plt.title(spectra)
+    plt.title(f"{spectra} (plot_graph)")
     plt.xlabel("Column #")
     plt.ylabel("Row #")
 
@@ -84,7 +84,7 @@ def plot_overlay_loop_graphs(img, row, spectra):
     plt.gcf().set_facecolor('black')
 
     plt.plot(cols, ints)
-    plt.title(f"{spectra}: Row = {row}", color='white')
+    plt.title(f"{spectra}: Row = {row} (plot_overlay_loop_graphs)", color='white')
 
     ax.set_facecolor('black')
     plt.xlabel("Column #", color='white')
@@ -111,7 +111,7 @@ def loop_graphs_by_col(col_start, col_end, img, spectra):
         plt.gcf().set_facecolor('black')
 
         plt.plot(rows, ints)
-        plt.title(f"{spectra}: Column = {col_start} - {col_end} ", color='white')
+        plt.title(f"{spectra}: Column = {col_start} - {col_end} (loop_graphs_by_col)", color='white')
 
         ax.set_facecolor('black')
         plt.xlabel("Row #", color='white')
@@ -153,7 +153,7 @@ def plot_overlay_loop_graphs_cols(img, col, spectra):
     plt.gcf().set_facecolor('black')
 
     plt.plot(rows, ints)
-    plt.title(f"{spectra}: Column = {col}", color='white')
+    plt.title(f"{spectra}: Column = {col} (plot_overlay_loop_graphs_cols)", color='white')
 
     ax.set_facecolor('black')
     plt.xlabel("Row #", color='white')
@@ -195,7 +195,7 @@ def loop_graphs(img, row):
                     #bbox=dict(boxstyle="round,pad=0.3", fc="red", ec="b", lw=0.5, alpha=0.7),
                 )
     plt.plot(cols, ints)
-    plt.title(f"Row = {row}", color='white')
+    plt.title(f"Row = {row} (loop_graphs)", color='white')
     plt.xlabel("Column #")
     plt.ylabel("Int")
 
@@ -256,7 +256,7 @@ def plot_loop_graphs(img, row, spectra):
     plt.gcf().set_facecolor('black')
 
     plt.plot(cols, ints)
-    plt.title(f"{spectra}: Row = {row}", color='white')
+    plt.title(f"{spectra}: Row = {row} (plot_loop_graphs)", color='white')
 
     ax.set_facecolor('black')
     plt.xlabel("Column #", color='white')
